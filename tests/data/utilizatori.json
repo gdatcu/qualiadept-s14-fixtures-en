@@ -1,0 +1,18 @@
+[
+  {
+    "testCase": "standard user",
+    "user": "standard_user",
+    "result": "inventory"
+  },
+  {
+    "testCase": "locked user",
+    "user": "locked_out_user",
+    "result": "locked"
+  },
+  {
+    "testCase": "wrong password",
+    "user": "standard_user",
+    "password": "wrong_password",
+    "result": "login"
+  }
+]

@@ -1,0 +1,5 @@
+[
+  { "testCase": "spaces only", "value": "   " },
+  { "testCase": "a single space", "value": " " },
+  { "testCase": "cleared field", "value": "" }
+]

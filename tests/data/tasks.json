@@ -1,0 +1,5 @@
+[
+  { "name": "Smoke: login with valid credentials", "priority": "high", "label": "Ridicată" },
+  { "name": "Smoke: search task by name", "priority": "medium", "label": "Medie" },
+  { "name": "Smoke: weekly report export", "priority": "low", "label": "Scăzută" }
+]

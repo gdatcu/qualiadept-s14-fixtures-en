@@ -1,0 +1,8 @@
+[
+  { "name": "Regression: expired password reset", "priority": "high", "label": "Ridicată" },
+  { "name": "Regression: sort by date", "priority": "medium", "label": "Medie" },
+  { "name": "Regression: pagination at 50 rows", "priority": "low", "label": "Scăzută" },
+  { "name": "Regression: diacritics in the title (șțăîâ)", "priority": "medium", "label": "Medie" },
+  { "name": "Regression: very long title for a complex test scenario", "priority": "high", "label": "Ridicată" },
+  { "name": "Regression: special characters & < > \" '", "priority": "low", "label": "Scăzută" }
+]
