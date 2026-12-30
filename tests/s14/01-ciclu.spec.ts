@@ -109,6 +109,8 @@ test('completes one of two new tasks', async ({ tracker }) => {
 
   // These steps are the scenario, so they stay in the test
   await tracker.addTask(first, 'low');
+  // Salvează is enabled again only after the server answers
+  await expect(tracker.taskRow(first)).toBeVisible();
   await tracker.addTask(second, 'high');
   await tracker.completeTask(first);
 
